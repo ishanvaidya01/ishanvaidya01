@@ -41,7 +41,7 @@
   <g transform="translate(30, 48)">
     <!-- Commits -->
     <g transform="translate(0, 0)">
-      <text x="0" y="18" fill="#E6EDF3" class="stat-val">249</text>
+      <text x="0" y="18" fill="#E6EDF3" class="stat-val">200</text>
       <text x="0" y="34" fill="#8B949E" class="stat-lbl">Yearly Commits</text>
     </g>
 
@@ -53,7 +53,7 @@
 
     <!-- Repos -->
     <g transform="translate(400, 0)">
-      <text x="0" y="18" fill="#E6EDF3" class="stat-val">12</text>
+      <text x="0" y="18" fill="#E6EDF3" class="stat-val">9</text>
       <text x="0" y="34" fill="#8B949E" class="stat-lbl">Repositories</text>
     </g>
 
@@ -66,33 +66,33 @@
 
   <!-- Language Progress Bar Track -->
   <rect x="30" y="104" width="770" height="8" rx="2" fill="#21262D" />
-  <rect x="30.0" y="104" width="375.0" height="8" rx="2" fill="#F1E05A" /><rect x="405.0" y="104" width="203.3" height="8" rx="2" fill="#3572A5" /><rect x="608.3" y="104" width="103.2" height="8" rx="2" fill="#3178C6" /><rect x="711.5" y="104" width="53.9" height="8" rx="2" fill="#E34C26" /><rect x="765.4" y="104" width="23.9" height="8" rx="2" fill="#563D7C" />
+  <rect x="30.0" y="104" width="401.9" height="8" rx="2" fill="#F1E05A" /><rect x="431.9" y="104" width="194.8" height="8" rx="2" fill="#3572A5" /><rect x="626.8" y="104" width="110.9" height="8" rx="2" fill="#3178C6" /><rect x="737.6" y="104" width="26.2" height="8" rx="2" fill="#563D7C" /><rect x="763.8" y="104" width="24.6" height="8" rx="2" fill="#E34C26" />
 
   <!-- Language Legend -->
   
         <g transform="translate(30, 128)">
           <circle cx="4" cy="4" r="3.5" fill="#F1E05A" />
-          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">JavaScript <tspan fill="#8B949E">48.7%</tspan></text>
+          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">JavaScript <tspan fill="#8B949E">52.2%</tspan></text>
         </g>
         
         <g transform="translate(156, 128)">
           <circle cx="4" cy="4" r="3.5" fill="#3572A5" />
-          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">Python <tspan fill="#8B949E">26.4%</tspan></text>
+          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">Python <tspan fill="#8B949E">25.3%</tspan></text>
         </g>
         
         <g transform="translate(254, 128)">
           <circle cx="4" cy="4" r="3.5" fill="#3178C6" />
-          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">TypeScript <tspan fill="#8B949E">13.4%</tspan></text>
+          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">TypeScript <tspan fill="#8B949E">14.4%</tspan></text>
         </g>
         
         <g transform="translate(380, 128)">
-          <circle cx="4" cy="4" r="3.5" fill="#E34C26" />
-          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">HTML <tspan fill="#8B949E">7.0%</tspan></text>
+          <circle cx="4" cy="4" r="3.5" fill="#563D7C" />
+          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">CSS <tspan fill="#8B949E">3.4%</tspan></text>
         </g>
         
-        <g transform="translate(464, 128)">
-          <circle cx="4" cy="4" r="3.5" fill="#563D7C" />
-          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">CSS <tspan fill="#8B949E">3.1%</tspan></text>
+        <g transform="translate(457, 128)">
+          <circle cx="4" cy="4" r="3.5" fill="#E34C26" />
+          <text x="13" y="7" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#E6EDF3">HTML <tspan fill="#8B949E">3.2%</tspan></text>
         </g>
         
 </svg>
