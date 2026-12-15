@@ -41,13 +41,13 @@
   <g transform="translate(30, 48)">
     <!-- Commits -->
     <g transform="translate(0, 0)">
-      <text x="0" y="18" fill="#1F2328" class="stat-val">209</text>
+      <text x="0" y="18" fill="#1F2328" class="stat-val">212</text>
       <text x="0" y="34" fill="#656D76" class="stat-lbl">Yearly Commits</text>
     </g>
 
     <!-- PRs -->
     <g transform="translate(200, 0)">
-      <text x="0" y="18" fill="#1F2328" class="stat-val">10</text>
+      <text x="0" y="18" fill="#1F2328" class="stat-val">11</text>
       <text x="0" y="34" fill="#656D76" class="stat-lbl">Pull Requests</text>
     </g>
 
